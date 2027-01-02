@@ -1,0 +1,7 @@
+name = "ai-video-studio-r"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+GEMINI_MODEL = "gemini-2.5-flash"
+ELEVENLABS_MODEL = "eleven_multilingual_v2"
